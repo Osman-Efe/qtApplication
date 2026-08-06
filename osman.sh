@@ -48,3 +48,4 @@ echo "----------------------------------------"
 cd "$ROOT_DIR" || exit 1
 ./qtApplication.bin
 
+//
