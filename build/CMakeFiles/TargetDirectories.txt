@@ -1,0 +1,9 @@
+/home/firatozk/qtApplication/build/CMakeFiles/qtApplication.dir
+/home/firatozk/qtApplication/build/CMakeFiles/edit_cache.dir
+/home/firatozk/qtApplication/build/CMakeFiles/rebuild_cache.dir
+/home/firatozk/qtApplication/build/CMakeFiles/list_install_components.dir
+/home/firatozk/qtApplication/build/CMakeFiles/install.dir
+/home/firatozk/qtApplication/build/CMakeFiles/install/local.dir
+/home/firatozk/qtApplication/build/CMakeFiles/install/strip.dir
+/home/firatozk/qtApplication/build/CMakeFiles/qtApplication_autogen_timestamp_deps.dir
+/home/firatozk/qtApplication/build/CMakeFiles/qtApplication_autogen.dir
