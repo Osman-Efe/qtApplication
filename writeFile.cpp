@@ -55,3 +55,5 @@ void writeFile(const QString Numbers){
         qDebug() << "File is not opened in writing mode..";
     }
 }
+
+//
