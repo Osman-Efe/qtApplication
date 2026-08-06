@@ -7,7 +7,7 @@
 #include "readFile.h"
 #include "writeFile.h"
 #include "time.h"
-
+#include "ip.h"
 
 int main(int argc, char *argv[])
 {
@@ -22,7 +22,8 @@ int main(int argc, char *argv[])
     writeFile(Numbers);
     readFile(Numbers);
 
+    getInternetLogInfo();
 
-    return 0;
+    return a.exec();
 }
 //
