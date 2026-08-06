@@ -1,0 +1,12 @@
+#QT Creator ayarları
+.qtcreator
+*.user
+
+#Derleme klasörü
+build/
+qtApplication
+qtApplication.bin
+
+#Diğer geçici dosyalar
+*.o
+*.moc

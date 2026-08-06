@@ -1,2 +1,0 @@
-set(__QT_DEPLOY_TARGET_qtApplication_FILE /home/firatozk/qtApplication/build/Desktop_Qt_6_11_1_Debug/qtApplication)
-set(__QT_DEPLOY_TARGET_qtApplication_TYPE EXECUTABLE)

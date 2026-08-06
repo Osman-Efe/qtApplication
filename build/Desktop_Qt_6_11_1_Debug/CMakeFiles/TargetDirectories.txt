@@ -1,9 +1,0 @@
-/home/firatozk/qtApplication/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/qtApplication.dir
-/home/firatozk/qtApplication/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/edit_cache.dir
-/home/firatozk/qtApplication/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/rebuild_cache.dir
-/home/firatozk/qtApplication/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/list_install_components.dir
-/home/firatozk/qtApplication/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/install.dir
-/home/firatozk/qtApplication/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/install/local.dir
-/home/firatozk/qtApplication/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/install/strip.dir
-/home/firatozk/qtApplication/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/qtApplication_autogen_timestamp_deps.dir
-/home/firatozk/qtApplication/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/qtApplication_autogen.dir
